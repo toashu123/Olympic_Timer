@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+body {
+  margin: 0; /* remove default spacing */
+}
+
+@layer utilities {
+  .gradient-background {
+    background: linear-gradient(
+      234deg,
+      #3a964a,
+      #6b1f26,
+      #b8ded6,
+      #31908b,
+      #314090,
+      #903131
+    );
+    background-size: 360% 360%;
+    animation: gradient-animation 18s ease infinite;
+    min-height: 100vh; /* full height */
+    width: 100vw; 
+  }
+
+  @keyframes gradient-animation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}
